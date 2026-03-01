@@ -1,0 +1,163 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background: url(image/comb.png);
+}
+
+header {
+    background-color: rgb(255, 222, 115);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+    top: 10%;
+    width: 80%;
+    margin: auto;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+#content {
+    background-color: #ffde73;
+    text-align: center;
+    width: 80%;
+    margin: auto;
+    border-radius: 10px;
+    padding: 20px;
+
+    /* p {
+        color: white;
+    } */
+}
+
+#home-container>*, #menu-container>*, #contact-container>* {
+    background-color: #c16a08;
+}
+
+.button {
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    padding: 15px 25px;
+    border: black solid 1px;
+}
+
+.heading-container {
+    width: clamp(250px, 80%, 1000px); 
+    margin: 0 auto;
+    margin-bottom: 100px;
+
+    padding: 10px;
+
+    clip-path: polygon(0 33.3%, 6% 0, 94% 0, 100% 33.3%, 100% 66.6%, 94% 100%, 6% 100%, 0 66.6%);
+}
+
+.heading {
+    margin: auto;
+    width: 97%;
+
+    background-color: #FFC60B;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    clip-path: polygon(0 33.3%, 5% 0, 95% 0, 100% 33.3%, 100% 66.6%, 95% 100%, 5% 100%, 0 66.6%);
+}
+
+.menu-heading-container{
+    width: clamp(250px, 60%, 1000px); 
+}
+
+.comb-outer{
+    width:clamp(275px,60%,450px);
+    margin:auto;
+    padding:20px;
+    clip-path: polygon(0 20%, 10% 0, 90% 0, 100% 20%, 100% 80%, 90% 100%, 10% 100%, 0 80%);
+    margin-bottom: 30px;
+}
+
+.menu-outer{
+  position:relative;
+  height:480px;
+  margin-bottom: 30px;
+}
+
+.comb-inner{
+    padding:20px;
+    background-color: #FFC60B;
+    clip-path: polygon(0 20%, 10% 0, 90% 0, 100% 20%, 100% 80%, 90% 100%, 10% 100%, 0 80%);
+    
+}
+
+.menu-inner{
+  position: relative;
+  height: 480px;
+  margin-bottom: 30px;
+  padding:0px;
+  text-align: left;
+}
+
+.dish-info{
+    padding: 20px;
+    width: 80%;
+    margin: auto    ;
+}
+.item-pic{
+      height: 250px;
+    width: 250px;
+    background-size: cover;
+    border-radius: 20px;
+    position: absolute;
+    bottom: 10px;
+    right: 45px;
+    border: 2px solid red;
+}
+
+/* .review {
+
+} */
+
+.customer{
+    margin-top: 20px;
+    margin-left:20px;
+    text-align: left;
+    font-weight: bold;
+}
+
+h1{
+    font-size:45px;
+}
+
+h3{
+    text-align: left;
+    margin-left: 20px;
+}
+
+
+.staff-name {
+    margin-left:initial;
+    margin-bottom: 20px;
+}
+
+.staff-name~p{
+    text-align: left;
+    margin-left: 50px;
+}
+
+
+@media only screen and (max-width:400px){
+    #content{
+        width:100%;
+        padding:0;
+    }
+    nav{
+        gap: 10px;
+    }
+    .button{
+        padding: 10px 15px;
+    }
+}
